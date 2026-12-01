@@ -1,0 +1,12 @@
+name: memory_notes
+display_name: 三层记忆
+category: memory
+short_desc: 原话/事实/印象三层记忆，带半衰期衰减、检索打分与印象生成
+desc: 原话/事实/印象三层记忆，带半衰期衰减、检索打分与印象生成
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 3.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 记忆
