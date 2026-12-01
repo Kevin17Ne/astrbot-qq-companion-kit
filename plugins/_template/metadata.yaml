@@ -1,0 +1,13 @@
+name: template
+display_name: 模板插件
+category: dev
+short_desc: 复制这个目录就能写自己的插件
+desc: 一个最小可运行插件，含工具、定时任务、上下文注入、结果拦截四种钩子
+help: 复制目录 → 改 @register 名字 → 改 metadata.yaml → 重启
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 模板
+  - 开发
