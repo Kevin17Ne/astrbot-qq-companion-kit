@@ -1,0 +1,12 @@
+name: image_note
+display_name: 看图
+category: perception
+short_desc: 看群/私聊图片并记录描述
+desc: 看群/私聊图片并记录描述
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 图片
