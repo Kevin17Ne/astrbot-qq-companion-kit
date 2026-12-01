@@ -1,0 +1,12 @@
+name: reflection
+display_name: 自我反思
+category: persona
+short_desc: 生成反思素材（self.md / style.md）
+desc: 生成反思素材（self.md / style.md）
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 反思
