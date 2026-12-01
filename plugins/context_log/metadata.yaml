@@ -1,0 +1,12 @@
+name: context_log
+display_name: 上下文记录
+category: dev
+short_desc: 记录每次请求的上下文字数，便于观察膨胀
+desc: 记录每次请求的上下文字数，便于观察膨胀
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 调试
