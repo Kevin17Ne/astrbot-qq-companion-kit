@@ -1,0 +1,13 @@
+name: idle_think
+display_name: 驱动力
+category: autonomy
+short_desc: 好奇/无聊随时间增长，攒够了自己去看东西、写日记；带兴趣库与话题跟进
+desc: 好奇/无聊随时间增长，攒够了自己去看东西、写日记；带兴趣库与话题跟进
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 4.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 自主
+  - 日记
