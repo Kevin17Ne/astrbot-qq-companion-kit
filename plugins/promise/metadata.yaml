@@ -1,0 +1,12 @@
+name: promise
+display_name: 承诺板
+category: memory
+short_desc: 追踪答应过但没做的事
+desc: 追踪答应过但没做的事
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 承诺
