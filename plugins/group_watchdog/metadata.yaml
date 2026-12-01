@@ -1,0 +1,13 @@
+name: group_watchdog
+display_name: 群观察
+category: group
+short_desc: 看群不说话；有人 @你/回复你 时私聊提醒；可代你回话
+desc: 看群不说话；有人 @你/回复你 时私聊提醒；可代你回话
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.4.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 群聊
+  - 提醒
