@@ -1,0 +1,13 @@
+name: community
+display_name: 社区浏览
+category: search
+short_desc: B 站评论区 + RSS 源（少数派/阮一峰/36氪等）
+desc: B 站评论区 + RSS 源（少数派/阮一峰/36氪等）
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - RSS
+  - 评论
