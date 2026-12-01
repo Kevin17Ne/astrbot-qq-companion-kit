@@ -1,0 +1,13 @@
+name: bond
+display_name: 关系度
+category: persona
+short_desc: 关系度 0-100，随对话升降，每日衰减
+desc: 关系度 0-100，随对话升降，每日衰减
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 关系
+  - 状态
