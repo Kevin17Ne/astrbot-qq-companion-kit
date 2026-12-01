@@ -1,0 +1,13 @@
+name: blackjack
+display_name: 21 点
+category: fun
+short_desc: 她当庄，和你玩 21 点，牌面由代码计算
+desc: 她当庄，和你玩 21 点，牌面由代码计算
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 游戏
+  - 21点
