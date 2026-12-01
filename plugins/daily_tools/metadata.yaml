@@ -1,0 +1,12 @@
+name: daily_tools
+display_name: 实用工具
+category: utility
+short_desc: 查天气（中国天气网，国内准确）
+desc: 查天气（中国天气网，国内准确）
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 天气
