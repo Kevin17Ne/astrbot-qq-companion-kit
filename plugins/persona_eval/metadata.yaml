@@ -1,0 +1,12 @@
+name: persona_eval
+display_name: 人格评测
+category: persona
+short_desc: 每周一次人格一致性评测并发送结果
+desc: 每周一次人格一致性评测并发送结果
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 评测
