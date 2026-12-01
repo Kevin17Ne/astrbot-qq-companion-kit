@@ -1,0 +1,10 @@
+# 配置与数据（个人隐私，绝不提交）
+plugins/_shared/settings.json
+**/data/
+**/__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+*.log
+.env
