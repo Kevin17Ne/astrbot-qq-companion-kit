@@ -1,0 +1,13 @@
+name: people
+display_name: 群友画像
+category: group
+short_desc: 逐句积累群友印象，攒够一次反思
+desc: 逐句积累群友印象，攒够一次反思
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 2.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 群聊
+  - 画像
