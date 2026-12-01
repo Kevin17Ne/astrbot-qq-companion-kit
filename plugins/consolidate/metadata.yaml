@@ -1,0 +1,13 @@
+name: consolidate
+display_name: 夜间巩固
+category: memory
+short_desc: 凌晨把当天高强度记忆合成 1-2 句印象
+desc: 凌晨把当天高强度记忆合成 1-2 句印象
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 记忆
+  - 巩固
