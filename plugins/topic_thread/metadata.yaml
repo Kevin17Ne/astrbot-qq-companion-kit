@@ -1,0 +1,13 @@
+name: topic_thread
+display_name: 话题跟进
+category: autonomy
+short_desc: 记下没聊完的事，隔天可以接上
+desc: 记下没聊完的事，隔天可以接上
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 对话
+  - 跟进
