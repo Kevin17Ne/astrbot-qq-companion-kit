@@ -1,0 +1,13 @@
+name: ambient
+display_name: 潜意识天气
+category: utility
+short_desc: 知道他在哪个城市、天气如何，但不主动说
+desc: 知道他在哪个城市、天气如何，但不主动说
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 天气
+  - 潜意识
