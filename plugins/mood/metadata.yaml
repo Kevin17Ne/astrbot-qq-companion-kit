@@ -1,0 +1,12 @@
+name: mood
+display_name: 情绪状态
+category: persona
+short_desc: 6 种情绪状态机（平静/开心/低落/烦躁/粘人/困）
+desc: 6 种情绪状态机（平静/开心/低落/烦躁/粘人/困）
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 2.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 情绪
