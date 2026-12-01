@@ -1,0 +1,13 @@
+name: files
+display_name: 读取文件
+category: utility
+short_desc: 读主人发来的 docx/pdf/xlsx/txt，支持分页与关键词检索
+desc: 读主人发来的 docx/pdf/xlsx/txt，支持分页与关键词检索
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 2.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 文件
+  - 解析
