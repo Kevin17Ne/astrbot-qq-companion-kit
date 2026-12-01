@@ -1,0 +1,13 @@
+name: merge_messages
+display_name: 合并消息
+category: chat
+short_desc: 判断主人说完没有：说完立刻回，没说完等待
+desc: 判断主人说完没有：说完立刻回，没说完等待
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 3.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 对话
+  - 防抖
