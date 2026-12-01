@@ -1,0 +1,12 @@
+name: proactive
+display_name: 主动找人
+category: autonomy
+short_desc: 在合适时机主动发消息（带人格、来源校验、重复检测）
+desc: 在合适时机主动发消息（带人格、来源校验、重复检测）
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 2.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 主动
