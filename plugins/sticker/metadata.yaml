@@ -1,0 +1,12 @@
+name: sticker
+display_name: 表情包
+category: media
+short_desc: 收集表情包、理解含义、按情绪发送，支持 GIF
+desc: 收集表情包、理解含义、按情绪发送，支持 GIF
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 2.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 表情包
