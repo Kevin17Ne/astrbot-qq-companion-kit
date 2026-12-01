@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 语法检查（全部插件）
+        run: python -m compileall -q plugins
+
+      - name: 隐私扫描
+        run: bash scripts/check_privacy.sh
+
+      - name: 校验示例配置是合法 JSON
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for p in ["settings.example.json", "plugins/_shared/settings.example.json"]:
+              json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
+              print("ok", p)
+          PY
+
+      - name: 校验插件 metadata
+        run: |
+          fail=0
+          for f in plugins/*/metadata.yaml; do
+            grep -q '^name:' "$f" || { echo "缺少 name: $f"; fail=1; }
+            grep -q '^version:' "$f" || { echo "缺少 version: $f"; fail=1; }
+          done
+          exit $fail
+
+      - name: 校验可执行脚本
+        run: |
+          for f in deploy.sh install.sh ops/*.sh scripts/*.sh; do
+            bash -n "$f" || { echo "shell 语法错误: $f"; exit 1; }
+          done
