@@ -1,0 +1,12 @@
+name: silence
+display_name: 允许不回
+category: chat
+short_desc: 收尾话可以不回；拦截误发的工具名
+desc: 收尾话可以不回；拦截误发的工具名
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 对话
