@@ -1,0 +1,12 @@
+name: split_reply
+display_name: 拆分回复
+category: chat
+short_desc: 按句子拆成多条消息发送，去掉句末句号
+desc: 按句子拆成多条消息发送，去掉句末句号
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.1.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 对话
