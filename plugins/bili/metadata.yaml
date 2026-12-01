@@ -1,0 +1,13 @@
+name: bili
+display_name: B站搜索
+category: search
+short_desc: 搜索 B 站视频和专栏（WBI 签名，免登录）
+desc: 搜索 B 站视频和专栏（WBI 签名，免登录）
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - B站
+  - 搜索
