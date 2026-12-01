@@ -1,0 +1,12 @@
+name: group_read
+display_name: 读群记录
+category: group
+short_desc: 读取群聊历史记录
+desc: 读取群聊历史记录
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 群聊
