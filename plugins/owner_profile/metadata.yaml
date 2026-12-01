@@ -1,0 +1,12 @@
+name: owner_profile
+display_name: 主人画像
+category: persona
+short_desc: 她眼里的你：习惯、喜好、雷点
+desc: 她眼里的你：习惯、喜好、雷点
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 画像
