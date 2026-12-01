@@ -1,0 +1,13 @@
+name: file_out
+display_name: 生成文件
+category: utility
+short_desc: 生成 txt/md/csv/xlsx/docx/pdf 并发回给主人
+desc: 生成 txt/md/csv/xlsx/docx/pdf 并发回给主人
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 文件
+  - 导出
