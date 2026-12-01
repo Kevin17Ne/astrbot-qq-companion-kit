@@ -1,0 +1,11 @@
+{
+  "owner_qq": "你的QQ号",
+  "owner_aliases": ["你的群昵称"],
+  "bot_qq": "机器人的小号QQ",
+  "group_id": "要观察的群号",
+  "school_city": "你上学的城市",
+  "home_city": "你家的城市",
+  "report_time": "21:30",
+  "eval_weekday": 6,
+  "eval_hour": 20
+}
