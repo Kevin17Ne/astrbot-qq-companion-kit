@@ -1,0 +1,12 @@
+name: self_stmt
+display_name: 自我陈述
+category: persona
+short_desc: 5 句自我陈述每轮注入，防止人格漂移
+desc: 5 句自我陈述每轮注入，防止人格漂移
+help: 安装后由 AstrBot 自动加载。配置见 plugins/_shared/settings.json。
+version: 1.0.0
+author: qq-companion
+repo: ""
+astrbot_version: ">=4.28.0"
+tags:
+  - 人格
